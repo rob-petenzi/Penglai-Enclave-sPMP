@@ -26,3 +26,4 @@ backup/
 host.txt
 Image
 opensbi-0.9/build-oe/
+__pycache__/
